@@ -32,7 +32,7 @@ CNN personalizada: Conv(64) → Conv(128) → Conv(256) → Conv(512)
 Classificação em cinco índices de refração
 ```
 
-Cada bloco convolucional utiliza max pooling. Além da classificação, são avaliados os efeitos da segmentação por SAM (Segment Anything Model), os mapas médios de ativação e os métodos Grad-CAM e SHAP. A pesquisa também compara abordagens com k-NN, classificadores sobre características profundas e YOLOv8n-CLS.
+Cada bloco convolucional utiliza max pooling. A arquitetura final emprega uma camada densa de 256 unidades, dropout de 0,5 e saída softmax com cinco classes. O autor confirmou a utilização da versão final da CNNv2, com treinamento de 20 épocas, nas análises SHAP, na extração de características para os classificadores tradicionais e na classificação dos feature maps. Os modelos treinados sobre as bases de mapas têm artefatos próprios; a identidade binária dos checkpoints históricos não foi verificada. Além da classificação, são avaliados os efeitos da segmentação por SAM (Segment Anything Model), os mapas médios de ativação e os métodos Grad-CAM e SHAP. A pesquisa também compara abordagens com k-NN, classificadores sobre características profundas e YOLOv8n-CLS.
 
 ## Resultados principais
 
@@ -125,7 +125,7 @@ Para testar a extração média dos feature maps a partir de um modelo treinado 
 
 - A organização ocorreu após a conclusão do mestrado: caminhos foram adaptados e os notebooks foram separados, sem novo treinamento.
 - A sintaxe dos 21 notebooks (189 células de código) e quatro testes unitários da média dos canais foram verificados. Os treinamentos e inferências completos não foram reexecutados.
-- A procedência exata dos mapas históricos, das máscaras SAM e de alguns artefatos ainda requer confirmação. O extrator posterior exige pesos treinados e não é apresentado como o código histórico comprovado. Consulte [limitações e verificações](docs/publication_review.md).
+- A versão metodológica da CNN (CNNv2 final, 20 épocas) foi confirmada pelo autor para SHAP, classificadores de características profundas e classificação dos mapas. Resta conferir, por comparação dos arquivos originais, a identidade dos checkpoints históricos. A rotina que gerou os mapas médios e as máscaras SAM usadas na validação cruzada também requer confirmação. O extrator posterior exige pesos treinados e não é apresentado como o código histórico comprovado. Consulte [limitações e verificações](docs/publication_review.md).
 - O escopo se limita ao estudo de **cinco classes**; experimentos posteriores de interpolação não integram este repositório.
 
 **Dados e autoria:** as imagens simuladas foram disponibilizadas por Sales (2024), as sintéticas são oriundas de Saraiva (2025) e as experimentais, dos estudos de Sales (2024) e Oliveira et al. (2025), conforme a dissertação. A contribuição desta pesquisa consiste na classificação e interpretação das imagens. Os datasets e pesos treinados não são distribuídos, e sua inclusão exige autorização dos responsáveis.
