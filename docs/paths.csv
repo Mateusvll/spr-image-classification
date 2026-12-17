@@ -1,0 +1,37 @@
+notebook,caminho_relativo_em_work
+notebooks/01_cnn/01_simulated.ipynb,Conjunto CNN/Modelos/modelo_otimizado.keras
+notebooks/01_cnn/01_simulated.ipynb,Conjunto CNN/simulated_images
+notebooks/01_cnn/02_gan.ipynb,Conjunto CNN/IMAGEM_SPR_GERADA_DCGAN
+notebooks/01_cnn/02_gan.ipynb,Conjunto CNN/Modelos/modelo_gan.keras
+notebooks/01_cnn/03_combined.ipynb,Conjunto CNN/Modelos/modelo_completo.keras
+notebooks/01_cnn/03_combined.ipynb,Conjunto CNN/gan_simulada
+notebooks/01_cnn/04_sam_masks.ipynb,Conjunto CNN/Modelos/modelo_sam.keras
+notebooks/01_cnn/04_sam_masks.ipynb,Conjunto CNN/simulated_images_sam_faixa
+notebooks/02_cross_validation/01_simulated_kfold5.ipynb,leave/resultados_kfold5_semente42_hash
+notebooks/02_cross_validation/01_simulated_kfold5.ipynb,leave/simulated_images
+notebooks/02_cross_validation/02_sam_same_folds.ipynb,leave/resultados_kfold5_sam_masks_semente42_hash
+notebooks/02_cross_validation/02_sam_same_folds.ipynb,leave/resultados_kfold5_semente42_hash
+notebooks/02_cross_validation/02_sam_same_folds.ipynb,leave/sam_masks
+notebooks/02_cross_validation/02_sam_same_folds.ipynb,leave/simulated_images
+notebooks/03_preprocessing/01_sam_segmentation.ipynb,CNNv2/SAM/checkpoints/sam_vit_h_4b8939.pth
+notebooks/03_preprocessing/01_sam_segmentation.ipynb,CNNv2/simulated_images
+notebooks/03_preprocessing/01_sam_segmentation.ipynb,CNNv2/simulated_images_sam_faixa
+notebooks/04_feature_maps/01_layer_models.ipynb,Conjunto CNN/Modelos_deep
+notebooks/04_feature_maps/01_layer_models.ipynb,Conjunto CNN/feature_maps
+notebooks/04_feature_maps/02_combo_2400_train.ipynb,Conjunto CNN/Modelos_deep/modelo_combo_2400.keras
+notebooks/04_feature_maps/02_combo_2400_train.ipynb,Conjunto CNN/feature_maps
+notebooks/04_feature_maps/03_combo_2400_inference.ipynb,Conjunto CNN/Modelos_deep/modelo_combo_2400.keras
+notebooks/04_feature_maps/05_morphological_analysis.ipynb,Experimentonovo
+notebooks/05_explainability/01_gradcam_last_layer.ipynb,Explicabilidade
+notebooks/05_explainability/02_gradcam_all_layers.ipynb,Explicabilidade
+notebooks/05_explainability/03_gradcam_experimental.ipynb,Explicabilidade/modelo_funcional.keras
+notebooks/05_explainability/04_shap_training_set.ipynb,Conjunto CNN/simulated_images
+notebooks/05_explainability/04_shap_training_set.ipynb,cnnshap
+notebooks/05_explainability/05_shap_single_image.ipynb,cnnshap/modelo_otimizado.keras
+notebooks/06_classifiers/01_projection_knn.ipynb,simulated_images
+notebooks/06_classifiers/02_projection_experimental.ipynb,simulated_images
+notebooks/06_classifiers/03_deep_feature_classifiers.ipynb,automl/Classicos
+notebooks/07_yolo_cls/01_yolov8n_cls.ipynb,simulated_images
+notebooks/07_yolo_cls/01_yolov8n_cls.ipynb,yolo_cls/SPR_YOLOCLS
+notebooks/07_yolo_cls/01_yolov8n_cls.ipynb,yolo_cls/runs
+notebooks/07_yolo_cls/01_yolov8n_cls.ipynb,yolo_cls/experimental_images
