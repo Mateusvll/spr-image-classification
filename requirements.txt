@@ -1,0 +1,19 @@
+# Versões documentadas na dissertação (Python 3.11.9, Windows CPU):
+tensorflow==2.16.1
+keras==3.5.0
+opencv-python==4.9.0.80
+numpy==1.26.4
+matplotlib==3.8.4
+scikit-learn==1.7.2
+shap==0.45.1
+# Complementares usados no código; versões originais não confirmadas:
+pandas
+scipy
+seaborn
+psutil
+Pillow
+joblib
+lightgbm
+xgboost
+jupyter
+ipykernel

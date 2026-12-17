@@ -1,0 +1,30 @@
+# Diretório de dados, checkpoints e resultados de novas execuções
+/work/
+/data/*
+!/data/README.md
+*.keras
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.ckpt
+*.onnx
+*.cache
+*.npy
+*.npz
+*.zip
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+.vscode/
+
+# Saídas de testes e ferramentas
+.pytest_cache/
+.coverage

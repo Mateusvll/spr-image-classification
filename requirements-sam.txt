@@ -1,0 +1,5 @@
+-r requirements.txt
+# Versões do experimento SAM ainda precisam ser recuperadas no ambiente original.
+torch
+torchvision
+segment-anything

@@ -1,0 +1,3 @@
+-r requirements.txt
+# Ultralytics: versão exata do ambiente histórico não confirmada.
+ultralytics
